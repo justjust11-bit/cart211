@@ -12,20 +12,33 @@
     font-style: normal;
 }
 
-
+body::before {
+    content: "";
+    position: fixed;
+    inset: 20px;
+    border: 2px solid #d6d6d6;
+}
 
 header{
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    box-sizing: border-box;
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     margin-bottom: 50px;
     color: rgb(214, 214, 214);
-    margin-top: 10vw;
+    margin-top: 1vw;
+    background: linear-gradient(to  left, #0d1011 20%, #1b4021 130%);
 }
 
 h1{ /* vw is viewport width */
     /* CLAMP MEANS MINIMUM, PREFERED AND MAXIMUM */
-font-size: clamp(2.5rem, 10vw, 8rem);
+font-size: clamp(2.5rem, 6vw, 8rem);
 text-shadow: 50px 30px 0 #333934;
+text-align: left;
+margin-left: 7vw;
+margin-block: 0;
+line-height: 2;
 }
 
 
@@ -64,13 +77,14 @@ text-shadow: 50px 30px 0 #333934;
 main>p:first-of-type {
     margin-top: 50px;
     text-align: right;
-    font-size:clamp(1.5rem, 4vw, 3rem);
+    font-size:clamp(1.5rem, 3vw, 3rem);
 }
 
 main>p:nth-of-type(2) {
     margin-top: 50px;
+    margin-left:8vw;
     text-align: center;
-    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-size: clamp(1.5rem, 3vw, 3rem);
 }
 
 main>p:nth-of-type(3){
@@ -78,15 +92,17 @@ main>p:nth-of-type(3){
     text-align: right;
     font-size: clamp(2rem,5vw, 4.3rem);
     font-style:bold;
-    color: #5a8c65;
+    color: #3e6346;
     text-shadow: 5px 5px 0 #2d362e;
+    opacity:1;
     
 }
 
 body {
     font-family: "Saira", sans-serif;
-    background: linear-gradient(to bottom right, #0d1011 50%, #eaeb9e 250%);
+    background: linear-gradient(to bottom right, #0d1011 60%, #eaeb9e 160%);
     color: #d6d6d6;
+    margin: 0;
 }
 
 main img{
@@ -112,14 +128,28 @@ main p{
     height: 50%;
     float:right;
     padding-left: 30px;
+    padding-bottom: 30vw;
 }
 
 .image-container{
     display: grid;
     /* how many columns, and their size is what 4,1fr means*/
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: 1fr;
     gap: 30px;
-    margin-top: 30px /* space after the paragraphs */
+    margin-left: 5vw;
+    margin-bottom: 10vw;
+    margin-top: -30vw; /* space after the paragraphs */
+}
+
+.image-container figure {
+    margin: 0;
+}
+
+.image-container img {
+    display: block;
+    width: 30vw;
+    height: auto;
+    opacity: 0.1;
 }
 
 #wrapper{
@@ -156,13 +186,7 @@ footer small{
     text-align: center;
 }
 
-/* make the fifth image customized */
-.im5{
-    grid-column-start:1;
-    grid-column-end:3;
-    grid-row-start:1;
-    grid-row-end:3;
-}
+
 
 .closing-message {
     margin-top: 10rem;
@@ -179,22 +203,26 @@ footer small{
     font-size: clamp(1.5rem, 4vw, 3rem);
 }
 
-.person img{
-    margin: 6rem auto;
-    display: block;
-    width:100%;
-    height:auto;
+
+.person img {
+    width: 25vw;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin-inline: auto;
 }
-
-@media (min-width: 700px) {
-    .person img {
-        width: 45%;
-    }
-}
-
-
-
 
 .text-story{
     margin-top:20px;
+}
+
+.diamond-2 {
+    width: clamp(8rem, 30vw, 24rem);
+    margin-top: 50vw, auto 0;
+}
+
+.diamond-2 img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
