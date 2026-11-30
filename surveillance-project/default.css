@@ -159,6 +159,7 @@ main p{
     margin: 0 auto;
 }
 
+
 footer{
     margin-top: 100px;
     margin-bottom: 10px;
@@ -339,5 +340,125 @@ footer small{
 .vow-button:hover,
 .vow-button:focus-visible {
     background: #a80000;
+}
+
+
+
+/* home page */
+
+.home-page::before {
+    content: none;
+}
+
+.home-page {
+    background: linear-gradient(to bottom right, #0d2340 0%, #173d68 55%, #3b78a5 100%);
+}
+
+.home-page main h1,
+.home-page main p {
+    color: #fff3f3;
+}
+
+.home-page .home-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    width: 100vw;
+    margin: 0 0 3rem calc(50% - 50vw);
+    padding: 0.75rem 1rem;
+    box-sizing: border-box;
+    border: 5px solid rgb(8, 0, 0);
+    background: #100800;
+    color: #d7d7e9;
+    font-size: clamp(0.9rem, 1.1vw, 1.1rem);
+    letter-spacing: 0.4em;
+}
+
+.home-page .home-nav a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.home-page .home-nav a:hover,
+.home-page .home-nav a:focus-visible {
+    color: #eb9eea;
+}
+
+.home-page .home-nav nav {
+    justify-self: center;
+}
+
+.home-page .home-nav nav a {
+    /* display: inline-block;
+    padding: 0.55em 1.5em;
+    border: 3px solid rgba(214, 214, 214, 0.8);
+    border-radius: 50%; */
+    font-size: 2.6em;
+    
+
+}
+
+.home-page .home-nav-person {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    overflow: hidden;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.home-page .home-nav-person img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-page .home-nav nav a,
+.home-page .home-nav-menu {
+    padding: 0.5rem 1rem;
+}
+
+.home-page .home-nav-menu {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-self: end;
+}
+
+.home-page .home-nav-menu img {
+    display: block;
+    width: 2.75rem;
+    height: auto;
+}
+
+.home-page .home-nav-menu span {
+    font-size: 1.4em;
+}
+
+@media (max-width: 600px) {
+    .home-page .home-nav {
+        grid-template-columns: 1fr auto;
+        row-gap: 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .home-page .home-nav-person {
+        width: 4rem;
+        height: 3.5rem;
+    }
+
+    .home-page .home-nav nav {
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: start;
+    }
+
+    .home-page .home-nav-menu {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
 }
 
