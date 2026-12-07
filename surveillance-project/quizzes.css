@@ -5,7 +5,7 @@
 }
 
 .quiz-page main {
-    margin-top: 1.5rem;
+    margin-top: 10rem;
 }
 
 .retail-page {
@@ -23,7 +23,7 @@
     padding: 1.5rem 1rem 4rem;
 }
 
-.retail-page .retail-main h1 {
+.quiz-page main .quiz-title {
     margin: 0 0 0.75rem;
     color: #fff3f3;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
@@ -32,7 +32,7 @@
     text-shadow: 5px 5px 0 #333934;
 }
 
-.retail-page .retail-intro {
+.quiz-page main .quiz-subtitle {
     margin: 0 auto 2rem;
     font-size: clamp(1rem, 2vw, 1.4rem);
     text-align: center;
@@ -44,6 +44,7 @@
     margin: 0 auto;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 2rem;
+    margin-top:3rem;
 }
 
 .retail-page .retail-card {
@@ -96,7 +97,7 @@
 .selection-page .selection-menu {
     position: relative;
     z-index: 3;
-    width: min(90%, 58rem);
+    width: min(80%, 58rem);
     margin: clamp(1rem, 3vh, 2rem) auto 0;
 }
 
@@ -113,7 +114,8 @@
 .selection-page .selection-options {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(0.75rem, 2vw, 1.5rem);
+    gap: clamp(0.75rem, 5vw, 2.5rem);
+    margin-top:4.5rem;
 }
 
 .selection-page .selection-button {
@@ -134,7 +136,7 @@
 .selection-page .selection-button:hover,
 .selection-page .selection-button:focus-visible {
     border-color: #ece6e6;
-    background: #241644;
+    background: #9d4e6a;
     color: #ffffff;
 }
 
@@ -162,4 +164,8 @@
 
 .selection-page::after {
     content: none;
+}
+
+.selection-page .selection-menu {
+    margin-top: 3rem;
 }
