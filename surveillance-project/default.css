@@ -354,9 +354,50 @@ footer small{
     background: linear-gradient(to bottom right, #0d2340 0%, #173d68 55%, #3b78a5 100%);
 }
 
+.home-screen {
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #0d2340 0%, #173d68 50%, #326990 100%);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.home-screen::after {
+    content: "";
+    position: fixed;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: clamp(5rem, 10vh, 5rem);
+    box-sizing: border-box;
+    border-top: 4px solid #0f2311;
+    background: #152c13;
+}
+
+.home-screen .home-nav,
+.home-screen .home-balance,
+.home-screen main h1,
+.home-screen main p {
+    position: relative;
+    z-index: 3;
+}
+
 .home-page main h1,
 .home-page main p {
     color: #fff3f3;
+}
+
+.home-page .home-house {
+    position: fixed;
+    z-index: 2;
+    left: 50%;
+    top: -40px;
+    width: min(110vw, 110vh);
+    height: auto;
+    margin: 0;
+    transform: translate(calc(-50% + 6%), 20%);
 }
 
 .home-page .home-nav {
