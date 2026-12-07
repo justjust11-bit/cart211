@@ -3,36 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width">
-    <title>Home</title>
-    <link rel="stylesheet" href="reset.css">
+    <title>Retail Therapy</title>
     <link rel="stylesheet" href="default.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="quizzes.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&display=swap" rel="stylesheet">
 </head>
-<body class="home-page redaction-50-regular">
+<body class="home-page retail-page quiz-page redaction-50-regular">
     <div id="wrapper">
         <header class="home-nav">
-            <a class="home-nav-diamond" href="home.html" aria-label="My home">
+            <a class="home-nav-diamond" href="vow.html" aria-label="Vow page">
                 <img src="assets/diamond.png" alt="">
             </a>
+            <span class="libre-barcode-128-regular home-nav-title">Don't worry about me. You're fascinating.</span>
             <nav class="home-nav-actions" aria-label="Main navigation">
                 <a class="home-nav-profile" href="index.html" aria-label="Profile">
                     <img src="assets/person_icon.png" alt="">
                 </a>
-                <a class="home-nav-home" href="index.html" aria-label="Main menu">
+                <a class="home-nav-home" href="home.html" aria-label="Main menu">
                     <img src="assets/house-icon.png" alt="">
                 </a>
             </nav>
         </header>
-        <div class="home-balance">
-            <img src="assets/coin.png" alt="">
-            <span>8 122$</span>
-        </div>
-        <main>
-            <h1 class="redaction-50-regular">HOME</h1>
-            <p>Welcome Home</p>
+        <main class="retail-main">
+            <h1>Retail Therapy</h1>
+            <p class="retail-intro">Something that helps when I'm having a rough time is retail therapy. Everyone's doing it! There's nothing quite like owning something for yourself. The things you own are a big part of your identity. What kind of person are you?</p>
+            <section class="retail-grid" aria-label="Retail therapy categories">
+                <article class="retail-card">
+                    <span class="retail-card-icon" aria-hidden="true"></span>
+                    <h2>Cute top</h2>
+                    <p>You'll never feel like yourself if you don't buy this top.</p>
+                </article>
+                <article class="retail-card">
+                    <span class="retail-card-icon" aria-hidden="true"></span>
+                    <h2>Accessory</h2>
+                    <p>The perfect finish to your uncompleted look... Impress the people you know with it's subtlety</p>
+                </article>
+                <article class="retail-card">
+                    <span class="retail-card-icon" aria-hidden="true"></span>
+                    <h2>Beauty</h2>
+                    <p>Let's face it. You aren't very beautiful. But there isn't anything beauty products won't fix</p>
+                </article>
+                <article class="retail-card">
+                    <span class="retail-card-icon" aria-hidden="true"></span>
+                    <h2>Home Deco</h2>
+                    <p>Decorate your home with the lifestyle you wish you had.</p>
+                </article>
+                <article class="retail-card">
+                    <span class="retail-card-icon" aria-hidden="true"></span>
+                    <h2>Music</h2>
+                    <p>Support your favourite artist! By owning their CD, nobody can call you a poser.</p>
+                </article>
+                <article class="retail-card">
+                    <span class="retail-card-icon" aria-hidden="true"></span>
+                    <h2>Sweet Treats</h2>
+                    <p>It's self care to treat yourself! Calories and sugar are an abstract concept, just indulge!</p>
+                </article>
+            </section>
         </main>
     </div>
 </body>

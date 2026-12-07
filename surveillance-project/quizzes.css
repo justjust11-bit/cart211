@@ -1,0 +1,165 @@
+/* Shared background for the quiz destinations */
+.quiz-page {
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #0d2340 0%, #7f5fd7 40%, #231f52 40%);
+}
+
+.quiz-page main {
+    margin-top: 1.5rem;
+}
+
+.retail-page {
+    min-height: 100vh;
+}
+
+.retail-page #wrapper {
+    width: min(90%, 80rem);
+    margin: 0 auto;
+}
+
+.retail-page .retail-main {
+    max-width: 72rem;
+    margin: 1.5rem auto 0;
+    padding: 1.5rem 1rem 4rem;
+}
+
+.retail-page .retail-main h1 {
+    margin: 0 0 0.75rem;
+    color: #fff3f3;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.15;
+    text-align: center;
+    text-shadow: 5px 5px 0 #333934;
+}
+
+.retail-page .retail-intro {
+    margin: 0 auto 2rem;
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    text-align: center;
+}
+
+.retail-page .retail-grid {
+    display: grid;
+    max-width: 60rem;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.retail-page .retail-card {
+    min-height: 15rem;
+    padding: 1rem;
+    border: 3px solid #afa4a4;
+    background: rgba(11, 3, 3, 0.85);
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.retail-page .retail-card-icon {
+    display: grid;
+    min-height: 7rem;
+    margin-bottom: 0.9rem;
+    place-items: center;
+    border: 2px solid rgba(215, 215, 233, 0.45);
+    background: #000;
+    font-size: clamp(3.5rem, 6vw, 5rem);
+}
+
+.retail-page .retail-card h2 {
+    margin: 0 0 0.5rem;
+    color: #fff3f3;
+    font-size: clamp(1.3rem, 2vw, 1.7rem);
+}
+
+.retail-page .retail-card p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 850px) {
+    .retail-page .retail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .retail-page .retail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .retail-page .retail-main {
+        padding: 1.25rem 0 3rem;
+    }
+}
+
+.selection-page .selection-menu {
+    position: relative;
+    z-index: 3;
+    width: min(90%, 58rem);
+    margin: clamp(1rem, 3vh, 2rem) auto 0;
+}
+
+.selection-page .selection-menu h1 {
+    position: static;
+    margin: 0 0 1.5rem;
+    color: #fff3f3;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.15;
+    text-align: center;
+    text-shadow: 4px 4px 0 #333934;
+}
+
+.selection-page .selection-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.selection-page .selection-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: clamp(5rem, 16vh, 9rem);
+    padding: 1rem;
+    border: 3px solid #afa4a4;
+    background: #0b0303;
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+    color: #fff3f3;
+    font-size: clamp(1.1rem, 2.5vw, 1.8rem);
+    text-align: center;
+    text-decoration: none;
+}
+
+.selection-page .selection-button:hover,
+.selection-page .selection-button:focus-visible {
+    border-color: #ece6e6;
+    background: #241644;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .selection-page .selection-menu {
+        width: calc(100% - 1rem);
+        margin-top: 1rem;
+    }
+
+    .selection-page .selection-menu h1 {
+        margin-bottom: 1rem;
+        font-size: clamp(1.75rem, 7vw, 2.5rem);
+    }
+
+    .selection-page .selection-options {
+        gap: 0.75rem;
+    }
+
+    .selection-page .selection-button {
+        min-height: clamp(5rem, 15vh, 7rem);
+        padding: 0.75rem;
+        font-size: clamp(1rem, 4vw, 1.3rem);
+    }
+}
+
+.selection-page::after {
+    content: none;
+}
