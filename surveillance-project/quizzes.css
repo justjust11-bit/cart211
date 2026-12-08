@@ -28,14 +28,14 @@
     color: #fff3f3;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
     line-height: 1.15;
-    text-align: center;
+    text-align: left;
     text-shadow: 5px 5px 0 #333934;
 }
 
 .quiz-page main .quiz-subtitle {
     margin: 0 auto 2rem;
     font-size: clamp(1rem, 2vw, 1.4rem);
-    text-align: center;
+    text-align: left;
 }
 
 .retail-page .retail-grid {
@@ -51,7 +51,7 @@
     min-height: 15rem;
     padding: 1rem;
     border: 3px solid #afa4a4;
-    background: rgba(11, 3, 3, 0.85);
+    background: rgba(82, 87, 105, 0.85);
     box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
     text-align: center;
 }
@@ -62,8 +62,15 @@
     margin-bottom: 0.9rem;
     place-items: center;
     border: 2px solid rgba(215, 215, 233, 0.45);
-    background: #000;
+    background: #ffe1f991;
     font-size: clamp(3.5rem, 6vw, 5rem);
+}
+
+.retail-page .retail-card-icon img {
+    display: block;
+    width: 100%;
+    height: 7rem;
+    object-fit: contain;
 }
 
 .retail-page .retail-card h2 {
@@ -136,7 +143,7 @@
 .selection-page .selection-button:hover,
 .selection-page .selection-button:focus-visible {
     border-color: #ece6e6;
-    background: #9d4e6a;
+    background: #4f537a;
     color: #ffffff;
 }
 
@@ -168,4 +175,10 @@
 
 .selection-page .selection-menu {
     margin-top: 3rem;
+}
+
+.libre-barcode-ean13-text-regular {
+    font-family: "Libre Barcode EAN13 Text", system-ui;
+    font-weight: 400;
+    font-style: normal;
 }
