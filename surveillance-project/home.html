@@ -11,6 +11,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js" defer></script>
+    <script src="account-balance.js" defer></script>
 </head>
 <body class="home-page home-screen redaction-50-regular">
     <div id="wrapper">
@@ -29,7 +31,8 @@
             </nav>
         </header>
         <div class="home-balance">
-            <span>8 122$</span>
+            <span data-account-balance data-starting-balance="8122">8122$</span>
+            <p id="negative-balance-message">Money comes back. <br>Time well spent doesn't.</p>
         </div>
         <main>
             <h1 class="redaction-50-regular">Welcome Home</h1>

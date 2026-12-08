@@ -14,6 +14,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&family=Libre+Barcode+EAN13+Text&display=swap"
         rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js" defer></script>
+    <script src="account-balance.js" defer></script>
 </head>
 <body class="home-page retail-page quiz-page redaction-50-regular">
     <div id="wrapper">
@@ -31,6 +33,9 @@
                 </a>
             </nav>
         </header>
+        <div class="home-balance" aria-label="Main account balance">
+            <span data-account-balance data-starting-balance="8122">8122$</span>
+        </div>
         <main class="retail-main">
             <h1 class="quiz-title">Retail Therapy</h1>
             <p class="quiz-subtitle">Something that helps when I'm having a rough time is retail therapy. Everyone's doing it! There's nothing quite like owning something for yourself. The things you own are a big part of your identity. What kind of person are you?</p>
@@ -39,51 +44,71 @@
                     <span class="retail-card-icon" aria-hidden="true">
                         <img src="assets/shirt.png" alt="">
                     </span>
-                    <h2>Cute top</h2>
+                    <h2>Fashionable Shirt</h2>
                     <p>You'll never feel like yourself if you don't buy this top.</p>
                     <p class="libre-barcode-ean13-text-regular">Learn to be comfortable telling a lie</p>
+                    <p class="retail-card-price">Only 599$!</p>
+                    <button class="instabuy-button" type="button" data-price="599">INSTABUY</button>
+                    <p class="purchase-feedback" aria-live="polite"></p>
                 </article>
                 
                 <article class="retail-card">
                     <span class="retail-card-icon" aria-hidden="true">
                         <img src="assets/music.png" alt="">
                     </span>
-                    <h2>Music</h2>
+                    <h2>Tasteful Music</h2>
                     <p>Support your favourite artist! By owning their CD, nobody can call you a poser.</p>
                     <p class="libre-barcode-ean13-text-regular">If no one sees it done, has it happened at all</p>
+                    <p class="retail-card-price"> 399$ for a limited time only!</p>
+                    <button class="instabuy-button" type="button" data-price="399">INSTABUY</button>
+                    <p class="purchase-feedback" aria-live="polite"></p>
                 </article>
                 <article class="retail-card">
                     <span class="retail-card-icon" aria-hidden="true">
                         <img src="assets/cake.png" alt="">
                     </span>
-                    <h2>Sweet Treats</h2>
+                    <h2>Sweet Treat</h2>
                     <p>It's self care to treat yourself! Calories and sugar are an abstract concept, just indulge!</p>
                     <p class="libre-barcode-ean13-text-regular">State of mind prime for more intaking</p>
+                    <p class="retail-card-price">Only 599$!</p>
+                    <button class="instabuy-button" type="button" data-price="599">INSTABUY</button>
+                    <p class="purchase-feedback" aria-live="polite"></p>
                 </article>
+
                 <article class="retail-card">
                     <span class="retail-card-icon" aria-hidden="true">
-                        <img src="assets/ring.png" alt="">
+                        <img src="assets/room.png" alt="">
                     </span>
-                    <h2>Accessory</h2>
-                    <p>The perfect finish to your uncompleted look... Impress the people you know with it's subtlety</p>
-                    <p class="libre-barcode-ean13-text-regular">If no one notices, its all insignificant</p>
+                    <h2>Fresh Home Deco</h2>
+                    <p>Decorate your home with the lifestyle you wish you had.</p>
+                    <p class="libre-barcode-ean13-text-regular">Become one holding the materials of lost dreams</p>
+                    <p class="retail-card-price">Only 599$!</p>
+                    <button class="instabuy-button" type="button" data-price="599">INSTABUY</button>
+                    <p class="purchase-feedback" aria-live="polite"></p>
                 </article>
                 <article class="retail-card">
                     <span class="retail-card-icon" aria-hidden="true">
                         <img src="assets/lips.png" alt="">
                     </span>
-                    <h2>Beauty</h2>
+                    <h2>Beauty Enhancing</h2>
                     <p>Let's face it. You aren't very beautiful. But there isn't anything beauty products won't fix</p>
                     <p class="libre-barcode-ean13-text-regular">Certain changes arent beneficial</p>
+                    <p class="retail-card-price">Only 999$ for a lifetime of adoration!</p>
+                    <button class="instabuy-button" type="button" data-price="999">INSTABUY</button>
+                    <p class="purchase-feedback" aria-live="polite"></p>
                 </article>
                 <article class="retail-card">
                     <span class="retail-card-icon" aria-hidden="true">
-                        <img src="assets/room.png" alt="">
+                        <img src="assets/ring.png" alt="">
                     </span>
-                    <h2>Home Deco</h2>
-                    <p>Decorate your home with the lifestyle you wish you had.</p>
-                    <p class="libre-barcode-ean13-text-regular">Become one holding the materials of lost dreams</p>
+                    <h2>Perfect Accessory</h2>
+                    <p>The perfect finish to your uncompleted look... Impress the people you know with it's subtlety</p>
+                    <p class="libre-barcode-ean13-text-regular">If no one notices, its all insignificant</p>
+                    <p class="retail-card-price">Only 599$!</p>
+                    <button class="instabuy-button" type="button" data-price="599">INSTABUY</button>
+                    <p class="purchase-feedback" aria-live="polite"></p>
                 </article>
+
 
             </section>
         </main>

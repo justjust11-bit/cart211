@@ -73,6 +73,18 @@
     margin-top: 1em;
 }
 
+.home-screen .home-balance {
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.home-screen #negative-balance-message {
+    display: none;
+    max-width: 15rem;
+    margin: 1rem 0 0;
+    text-align: right;
+}
+
 .home-screen {
     height: 100vh;
     height: 100svh;

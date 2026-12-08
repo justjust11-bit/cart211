@@ -85,6 +85,33 @@
     line-height: 1.5;
 }
 
+.retail-page .retail-card .retail-card-price {
+    margin-top: 0.75rem;
+    font-weight: 700;
+}
+
+.retail-page .instabuy-button {
+    margin-top: 0.5rem;
+    padding: 0.6rem 1rem;
+    border: 2px solid #fff3f3;
+    background: #231f52;
+    color: #fff3f3;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.retail-page .instabuy-button:hover,
+.retail-page .instabuy-button:focus-visible {
+    background: #7f5fd7;
+}
+
+.retail-page .purchase-feedback {
+    min-height: 1.5em;
+    margin-top: 0.4rem;
+    font-size: 0.875rem;
+}
+
 @media (max-width: 850px) {
     .retail-page .retail-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
