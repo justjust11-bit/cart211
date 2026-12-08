@@ -80,9 +80,10 @@
 
 .home-screen #negative-balance-message {
     display: none;
-    max-width: 15rem;
+    max-width: 20rem;
     margin: 1rem 0 0;
     text-align: right;
+    font-size:1.5rem;
 }
 
 .home-screen {

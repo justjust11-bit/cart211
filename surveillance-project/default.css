@@ -1,5 +1,9 @@
 
 /* fonts */
+html {
+    overflow-x: clip;
+}
+
 .redaction-50-regular {
     font-family: "Redaction 50", serif;
     font-weight: 400;
@@ -105,6 +109,7 @@ body {
     background: linear-gradient(to bottom right, #0d1011 60%, #eaeb9e 160%);
     color: #d6d6d6;
     margin: 0;
+    overflow-x: clip;
 }
 
 main img{
