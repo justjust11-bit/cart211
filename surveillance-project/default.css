@@ -502,11 +502,79 @@ footer small{
 }
 
 .new-start::before {
-    content: none;
+    content: "";
+    position: fixed;
+    z-index: 10;
+    inset: 0;
+    border: 0;
+    background: #000;
+    pointer-events: none;
+    animation: new-start-sky-fade 1.5s ease-out both;
+}
+
+@keyframes new-start-sky-fade {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .new-start::before {
+        animation: none;
+        opacity: 0;
+    }
 }
 
 .new-start header {
     display: none;
+}
+
+.new-start .relief {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+}
+
+.new-start-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(1rem, 3vh, 1.5rem);
+}
+
+.new-start-message {
+    width: min(82vw, 70rem);
+    margin: 0;
+    color: #000;
+    font-family: "Redaction 50", serif;
+    font-size: clamp(1.1rem, 3vw, 2.2rem);
+    font-weight: 700;
+    line-height: 1.8;
+    text-align: center;
+    text-shadow: -1px -1px 0 #3e3e3e, 1px -1px 0 #3e3e3e, -1px 1px 0 #3e3e3e, 1px 1px 0 #3e3e3e;
+}
+
+.new-start-home-button {
+    padding: 0.65rem 1.25rem;
+    border: 2px solid #000;
+    border-radius: 999px;
+    background: #333131;
+    color: #fff;
+    font-family: "Redaction 50", serif;
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.new-start-home-button:hover,
+.new-start-home-button:focus-visible {
+    background: #c9c5c5;
+    color: #000;
 }
 
 .home-screen {

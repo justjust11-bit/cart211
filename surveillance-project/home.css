@@ -163,7 +163,7 @@
     overflow-y: auto;
     border: 3px solid rgb(225, 222, 222);
     border-radius: 0.25rem;
-    background: #677fb8;
+    background: #64759b;
     color: #ece6e6;
     box-shadow: 0 20px 60px rgb(252, 252, 252);
     font-size: clamp(0.95rem, 1.2vw, 1.1rem);
@@ -216,7 +216,7 @@
     padding: 0.4rem 0.65rem;
     border: 1px solid #afa4a4;
     border-radius: 1rem;
-    background: #2f317a;
+    background: #181a42;
     color: #ece6e6;
     font: inherit;
     cursor: pointer;
@@ -224,7 +224,7 @@
 
 .home-welcome-close:hover,
 .home-welcome-close:focus-visible {
-    background: #150e33;
+    background: #454799;
 }
 
 .home-welcome-popup p {
