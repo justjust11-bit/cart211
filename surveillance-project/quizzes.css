@@ -17,9 +17,13 @@
     margin: 0 auto;
 }
 
+.retail-page .home-balance {
+    margin-bottom: 0;
+}
+
 .retail-page .retail-main {
     max-width: 72rem;
-    margin: 1.5rem auto 0;
+    margin: 0.5rem auto 0;
     padding: 1.5rem 1rem 4rem;
 }
 

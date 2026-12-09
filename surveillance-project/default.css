@@ -494,8 +494,19 @@ footer small{
 }
 
 .new-start {
-    background-color:#173d68
-    
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+    background: #173d68 url("assets/sky.png") center / cover no-repeat;
+    image-rendering: pixelated;
+}
+
+.new-start::before {
+    content: none;
+}
+
+.new-start header {
+    display: none;
 }
 
 .home-screen {
