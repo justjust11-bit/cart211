@@ -13,6 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js" defer></script>
     <script src="account-balance.js" defer></script>
+    <script src="home-welcome.js" defer></script>
 </head>
 <body class="home-page home-screen redaction-50-regular">
     <div id="wrapper">
@@ -40,7 +41,21 @@
             <a class="home-house" href="selection_page.html" aria-label="Go to selection page">
                 <img src="assets/house-cart211.gif" alt="Pixel-art house with a smoking chimney">
             </a>
+            <img class="home-trees" src="assets/trees.png" alt="" aria-hidden="true">
         </main>
     </div>
+    <dialog class="home-welcome-popup" aria-labelledby="home-welcome-title" aria-describedby="home-welcome-copy">
+        <div class="home-welcome-popup-header">
+            <h2 id="home-welcome-title">Welcome to your authentic home!</h2>
+        </div>
+        <div id="home-welcome-copy">
+            <p>You'll feel comfortable being your true self here.</p>
+            <p>I brought some money from your bank account onto here! It'll be so much more convenient for you!</p>
+            <p>Click on your home to unearth your deepest self.</p>
+        </div>
+        <form method="dialog">
+            <button class="home-welcome-close" type="submit">Close</button>
+        </form>
+    </dialog>
 </body>
 </html>

@@ -28,7 +28,11 @@ function setup() {
     let startingBalance = Number(balanceDisplays[0].attribute("data-starting-balance"));
     let savedBalance = getItem(storageKey);
 
-    if (savedBalance === null || savedBalance === undefined) {
+    if (document.body.classList.contains("home-screen")) {
+        balance = startingBalance;
+        storeItem(storageKey, balance);
+    }
+    else if (savedBalance === null || savedBalance === undefined) {
         balance = Number(startingBalance);
     }
     else {
