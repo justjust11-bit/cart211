@@ -51,7 +51,7 @@
     min-height: 15rem;
     padding: 1rem;
     border: 3px solid #afa4a4;
-    background: rgba(82, 87, 105, 0.85);
+    background: #2e4565;
     box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
     text-align: center;
 }
@@ -85,17 +85,21 @@
     line-height: 1.5;
 }
 
+.retail-page .retail-card .retail-card-description {
+    margin-bottom: 0.75rem;
+}
+
 .retail-page .retail-card .retail-card-price {
-    margin-top: 0.75rem;
+    margin: 0 0 0.75rem;
     font-weight: 700;
 }
 
 .retail-page .instabuy-button {
     margin-top: 0.5rem;
     padding: 0.6rem 1rem;
-    border: 2px solid #fff3f3;
-    background: #231f52;
-    color: #fff3f3;
+    border: 2px solid #d6cccc;
+    background: #2f1e90;
+    color: #e3dada;
     font: inherit;
     font-weight: 700;
     cursor: pointer;
@@ -106,10 +110,10 @@
     background: #7f5fd7;
 }
 
-.retail-page .purchase-feedback {
+.retail-page .retail-card .purchase-feedback {
     min-height: 1.5em;
-    margin-top: 0.4rem;
-    font-size: 0.875rem;
+    margin: 1rem 0 0;
+    font-size: 1.125rem;
 }
 
 @media (max-width: 850px) {
@@ -133,6 +137,29 @@
     z-index: 3;
     width: min(80%, 58rem);
     margin: clamp(1rem, 3vh, 2rem) auto 0;
+}
+
+.selection-page .selection-sun,
+.selection-page .selection-moon {
+    position: fixed;
+    z-index: 1;
+    height: auto;
+    image-rendering: pixelated;
+    pointer-events: none;
+}
+
+.selection-page .selection-sun {
+    top: clamp(10rem, 14vh, 13rem);
+    left: clamp(1rem, 6vw, 5rem);
+    width: clamp(7rem, 15vw, 12rem);
+    opacity: 0.5;
+}
+
+.selection-page .selection-moon {
+    right: clamp(1.5rem, 5vw, 5rem);
+    bottom: clamp(6rem, 12vh, 8rem);
+    width: clamp(11rem, 26vw, 24rem);
+    opacity: 0.4;
 }
 
 .selection-page .selection-menu h1 {
@@ -159,7 +186,7 @@
     min-height: clamp(5rem, 16vh, 9rem);
     padding: 1rem;
     border: 3px solid #afa4a4;
-    background: #0b0303;
+    background: #2e4565;
     box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
     color: #fff3f3;
     font-size: clamp(1.1rem, 2.5vw, 1.8rem);
@@ -170,7 +197,7 @@
 .selection-page .selection-button:hover,
 .selection-page .selection-button:focus-visible {
     border-color: #ece6e6;
-    background: #4f537a;
+    background: #7379b4;
     color: #ffffff;
 }
 
@@ -178,6 +205,21 @@
     .selection-page .selection-menu {
         width: calc(100% - 1rem);
         margin-top: 1rem;
+    }
+
+    .selection-page .selection-sun {
+        top: 5.5rem;
+        left: 1rem;
+        width: clamp(6rem, 32vw, 9rem);
+    }
+
+    .selection-page .selection-moon {
+        right: auto;
+        bottom: 2rem;
+        left: 50%;
+        width: clamp(13rem, 65vw, 19rem);
+        transform: translateX(-50%);
+        opacity: 0.35;
     }
 
     .selection-page .selection-menu h1 {
@@ -202,6 +244,11 @@
 
 .selection-page .selection-menu {
     margin-top: 3rem;
+}
+
+.retail-page .retail-card .libre-barcode-ean13-text-regular {
+    font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+    line-height: 1.2;
 }
 
 .libre-barcode-ean13-text-regular {

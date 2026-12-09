@@ -14,7 +14,10 @@ let messages = [
     "Your life will change for the better!",
     "Thank you! But really, you should thank yourself!",
     "Great decision! Now another for your mother?",
-    "Your new life is on the way! Buy more for guaranteed satisfaction"
+    "Your new life is on the way! Buy more for guaranteed satisfaction",
+    "Buy another for the price of two divided by one!",
+    "You have amazing taste! What else do you love?"
+
 ];
 let balance;
 
