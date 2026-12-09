@@ -42,6 +42,119 @@
     text-align: left;
 }
 
+.personality-quiz-page #wrapper {
+    width: min(90%, 80rem);
+    margin: 0 auto;
+}
+
+.personality-quiz-page .home-nav {
+    position: relative;
+    z-index: 2;
+}
+
+.personality-quiz-sun {
+    position: fixed;
+    z-index: 0;
+    top: 50%;
+    right: 0;
+    left: 0;
+    width: min(100%, 80rem);
+    height: auto;
+    margin-inline: auto;
+    transform: translateY(-50%);
+    image-rendering: pixelated;
+    opacity: 0.24;
+    pointer-events: none;
+}
+
+@media (min-width: 601px) {
+    .personality-quiz-sun {
+        top: 57%;
+        right: 4vw;
+        left: auto;
+        width: min(60vw, 48rem, 85vh);
+        margin-inline: 0;
+    }
+}
+
+.personality-quiz-page main {
+    position: relative;
+    z-index: 1;
+    max-width: 72rem;
+    margin: clamp(4rem, 10.6vh, 8rem) auto 3rem;
+    padding: 1.5rem 1rem 4rem;
+}
+
+.personality-quiz-page main .quiz-title {
+    margin-bottom: 2rem;
+}
+
+.personality-quiz-page main .personality-quiz-intro {
+    max-width: 48rem;
+    margin: -1rem 0 2rem;
+}
+
+.personality-quiz {
+    box-sizing: border-box;
+    width: min(100%, 48rem);
+    margin-inline: auto;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border: 3px solid #afa4a4;
+    background: rgba(46, 69, 101, 0.86);
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+}
+
+.personality-quiz h2 {
+    margin: 0 0 1.75rem;
+    color: #fff3f3;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    line-height: 1.35;
+}
+
+.personality-quiz-answers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.personality-quiz-answer {
+    min-height: 5rem;
+    padding: 1rem;
+    border: 2px solid #afa4a4;
+    background: #2f1e90;
+    color: #fff3f3;
+    font: inherit;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    cursor: pointer;
+}
+
+.personality-quiz-answer:hover,
+.personality-quiz-answer:focus-visible {
+    background: #7379b4;
+}
+
+.personality-quiz-result {
+    margin: 0;
+    color: #fff3f3;
+    font-size: clamp(1.75rem, 5vw, 3rem);
+    line-height: 1.2;
+}
+
+.personality-quiz-restart {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.25rem;
+    border: 2px solid #afa4a4;
+    background: #2f1e90;
+    color: #fff3f3;
+    font: inherit;
+    cursor: pointer;
+}
+
+.personality-quiz-restart:hover,
+.personality-quiz-restart:focus-visible {
+    background: #7379b4;
+}
+
 .retail-page .retail-grid {
     display: grid;
     max-width: 60rem;
@@ -206,6 +319,18 @@
 }
 
 @media (max-width: 600px) {
+    .personality-quiz-page #wrapper {
+        width: calc(100% - 2rem);
+    }
+
+    .personality-quiz-page main {
+        margin-top: 3rem;
+    }
+
+    .personality-quiz-answers {
+        grid-template-columns: 1fr;
+    }
+
     .selection-page .selection-menu {
         width: calc(100% - 1rem);
         margin-top: 1rem;

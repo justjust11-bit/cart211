@@ -11,8 +11,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js" defer></script>
 </head>
-<body class="home-page quiz-page redaction-50-regular">
+<body class="home-page quiz-page personality-quiz-page redaction-50-regular">
     <div id="wrapper">
         <header class="home-nav">
             <a class="home-nav-diamond" href="vow.html" aria-label="Vow page">
@@ -27,10 +28,19 @@
                 </a>
             </nav>
         </header>
+        <img class="personality-quiz-sun" src="assets/sun.png" alt="" aria-hidden="true">
         <main>
             <h1 class="quiz-title">Personality Quiz</h1>
-            <p class="quiz-subtitle">Welcome Home</p>
+            <p class="quiz-subtitle personality-quiz-intro">Quizzes can help you understand who you are, and are also really fun!</p>
+            <section class="personality-quiz" aria-labelledby="personality-question" aria-live="polite">
+                <h2 id="personality-question">When making a choice, what matters more to you?</h2>
+                <div class="personality-quiz-answers" id="personality-answers">
+                    <button class="personality-quiz-answer" type="button">What feels right to me</button>
+                    <button class="personality-quiz-answer" type="button">What others expect of me</button>
+                </div>
+            </section>
         </main>
     </div>
+    <script src="personality-quiz.js" defer></script>
 </body>
 </html>
