@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width">
-    <title>Home</title>
+    <title>The Real You</title>
     <link rel="stylesheet" href="default.css">
     <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="quizzes.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
@@ -14,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&display=swap" rel="stylesheet">
 </head>
 
-<body class="home-page home-screen redaction-50-regular">
+<body class="home-page quiz-page real-you-page redaction-50-regular">
     <div id="wrapper">
         <header class="home-nav">
             <a class="home-nav-diamond" href="vow.html" aria-label="Vow page">
@@ -22,7 +23,7 @@
             </a>
             <span class="libre-barcode-128-regular home-nav-title">Don't worry about me. You're fascinating.</span>
             <nav class="home-nav-actions" aria-label="Main navigation">
-                <a class="home-nav-profile" href="index.html" aria-label="Profile">
+                <a class="home-nav-profile" href="the-real-you.html" aria-label="Profile">
                     <img src="assets/person_icon.png" alt="">
                 </a>
                 <a class="home-nav-home" href="home.html" aria-label="Main menu">
@@ -30,12 +31,14 @@
                 </a>
             </nav>
         </header>
-        <main>
-            <h1 class="redaction-50-regular">Welcome Home</h1>
-
-            <a class="home-house" href="selection_page.html" aria-label="Go to selection page">
-                <img src="assets/house-cart211.gif" alt="Pixel-art house with a smoking chimney">
-            </a>
+        <main class="real-you-main">
+            <img class="real-you-sun" src="assets/sun.png" alt="" aria-hidden="true">
+            <img class="real-you-moon" src="assets/moon.png" alt="" aria-hidden="true">
+            <h1 class="quiz-title">The Real You</h1>
+            <div class="person real-you-person">
+                <img src="assets/person.png" alt="Black pixel-art person silhouette">
+            </div>
+            <p class="real-you-reflection">Take this time to reflect on who You are. <br> What things do You want? What is missing from You that You can buy? How could they make You a better person? How does it make You more interesting than other people?</p>
         </main>
     </div>
 </body>

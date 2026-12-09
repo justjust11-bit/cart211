@@ -260,3 +260,122 @@
     font-weight: 400;
     font-style: normal;
 }
+
+.real-you-page .home-nav {
+    position: relative;
+    z-index: 3;
+}
+
+.real-you-page {
+    background: #000;
+}
+
+.real-you-page main {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    width: min(90%, 80rem);
+    min-height: calc(100vh - 8rem);
+    min-height: calc(100svh - 8rem);
+    margin: 1rem auto 0;
+    padding: 1rem 0 2rem;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.real-you-page main .quiz-title,
+.real-you-page .real-you-person,
+.real-you-page .real-you-reflection {
+    position: relative;
+    z-index: 2;
+}
+
+.real-you-page main .quiz-title {
+    margin: 0;
+    right: auto;
+    bottom: auto;
+    text-align: center;
+}
+
+.real-you-page .real-you-person {
+    width: clamp(10rem, 28vw, 22rem);
+    max-width: 80vw;
+    margin: 0;
+}
+
+.real-you-page .real-you-person img {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    filter: brightness(0) drop-shadow(0 0 2px rgba(255, 243, 243, 0.9));
+}
+
+.real-you-page .real-you-reflection {
+    width: min(90%, 48rem);
+    margin: 0;
+    color: #fff3f3;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    line-height: 1.6;
+    text-align: center;
+}
+
+.real-you-page .real-you-sun,
+.real-you-page .real-you-moon {
+    position: fixed;
+    z-index: 1;
+    height: auto;
+    image-rendering: pixelated;
+    pointer-events: none;
+}
+
+.real-you-page .real-you-sun {
+    top: clamp(10rem, 14vh, 13rem);
+    left: clamp(1rem, 6vw, 5rem);
+    width: clamp(7rem, 15vw, 12rem);
+    opacity: 0.5;
+}
+
+.real-you-page .real-you-moon {
+    right: clamp(1.5rem, 5vw, 5rem);
+    bottom: clamp(6rem, 12vh, 8rem);
+    width: clamp(11rem, 26vw, 24rem);
+    opacity: 0.4;
+}
+
+@media (max-width: 600px) {
+    .real-you-page main {
+        width: calc(100% - 1rem);
+        min-height: calc(100svh - 7rem);
+        margin-top: 0.5rem;
+        gap: 0.75rem;
+    }
+
+    .real-you-page .real-you-sun {
+        top: 4rem;
+        left: 1rem;
+        width: clamp(5rem, 25vw, 7rem);
+    }
+
+    .real-you-page .real-you-moon {
+        right: auto;
+        bottom: 2rem;
+        left: 50%;
+        width: clamp(13rem, 65vw, 19rem);
+        transform: translateX(-50%);
+        opacity: 0.35;
+    }
+
+    .real-you-page .real-you-person {
+        width: min(55vw, 12rem);
+    }
+}
+
+@media (min-width: 601px) {
+    .real-you-page .real-you-reflection {
+        margin-top: 0.75rem;
+    }
+}

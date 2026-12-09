@@ -561,7 +561,7 @@ footer small{
 
 .new-start-home-button {
     padding: 0.65rem 1.25rem;
-    border: 2px solid #000;
+    border: 0;
     border-radius: 999px;
     background: #333131;
     color: #fff;
@@ -711,10 +711,13 @@ footer small{
     }
 
     .vow-title {
-        top: 1rem;
-        left: 1rem;
-        width: calc(100% - 2rem);
+        top: 2.5rem;
+        left: 50%;
+        right: auto;
+        width: calc(100% - 3rem);
+        transform: translateX(-50%);
         font-size: clamp(1.1rem, 5vw, 1.5rem);
+        text-align: center;
     }
 
     .vow-popup p {
@@ -723,10 +726,14 @@ footer small{
         line-height: 1.5;
     }
 
+    .vow-popup p:first-of-type {
+        margin-top: 1.5rem;
+    }
+
     .hand {
         right: 0;
         bottom: 0;
-        width: 40%;
+        width: 48%;
     }
 
     .vow-button {
