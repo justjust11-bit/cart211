@@ -14,6 +14,12 @@ const opinionQuestions = [
     {
         q: "Every purchase made on this website directly contributes to your personal wellness, as well as promising you a better future. Not only can you get a brand new item, but you're also guaranteeing yourself a better life. It's a win-win!",
         a: ["My friend already bought 5 of each item available"]
+
+    },
+    {
+        q: "",
+        a: ["Continue Enlightement"]
+
     }
 ];
 
@@ -54,22 +60,6 @@ function showNext() {
     if (currentQuestion < opinionQuestions.length) {
         showQuestion();
     } else {
-        showResult();
+        window.location.href = "selection_page.html";
     }
-}
-
-function showResult() {
-    questionHeading.html("Result");
-    questionHeading.addClass("personality-quiz-result");
-    quizContainer.addClass("personality-quiz-complete");
-    answersContainer.addClass("personality-quiz-result-content");
-    answersContainer.html("");
-
-    let resultMessage = createP("You are someone full of life and thoughts about the world. It's a blessing to have the freedom to think, and expand your perspective.");
-    resultMessage.addClass("personality-quiz-result-message");
-    resultMessage.parent(answersContainer);
-
-    let continueLink = createA("selection_page.html", "Continue exploring You");
-    continueLink.addClass("personality-quiz-continue");
-    continueLink.parent(answersContainer);
 }

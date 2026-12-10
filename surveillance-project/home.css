@@ -4,6 +4,13 @@
     content: none;
 }
 
+html.opinion-changer-page,
+body.opinion-changer-page,
+html.retail-page,
+body.retail-page {
+    overflow-x: hidden;
+}
+
 .home-page main h1 {
     color: #fff3f3;
     bottom: 100px;
