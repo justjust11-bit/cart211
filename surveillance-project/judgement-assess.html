@@ -13,8 +13,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Libre+Barcode+128&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js" defer></script>
 </head>
-<body class="home-page quiz-page redaction-50-regular">
+<body class="home-page quiz-page judgement-assess-page redaction-50-regular">
     <div id="wrapper">
         <header class="home-nav">
             <a class="home-nav-diamond" href="vow.html" aria-label="Vow page">
@@ -30,10 +31,19 @@
                 </a>
             </nav>
         </header>
+        <img class="judgement-assess-moon" src="assets/moon.png" alt="" aria-hidden="true">
         <main>
             <h1 class="quiz-title">Judgement Assessment</h1>
-            <p class="quiz-subtitle">Welcome Home</p>
+            <p class="quiz-subtitle personality-quiz-intro">Ever since you started your journey, I've trusted you and your judgement. There are no right or wrong answers here, just tell me how you feel.</p>
+            <section class="personality-quiz" aria-labelledby="judgement-question" aria-live="polite">
+                <h2 id="judgement-question">I love all and everything</h2>
+                <div class="personality-quiz-answers" id="judgement-answers">
+                    <button class="personality-quiz-answer" type="button">Starting from now, yes</button>
+                    <button class="personality-quiz-answer" type="button">No</button>
+                </div>
+            </section>
         </main>
     </div>
+    <script src="judgement-assess.js" defer></script>
 </body>
 </html>

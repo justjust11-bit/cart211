@@ -42,17 +42,23 @@
     text-align: left;
 }
 
-.personality-quiz-page #wrapper {
+.personality-quiz-page #wrapper,
+.judgement-assess-page #wrapper,
+.opinion-changer-page #wrapper {
     width: min(90%, 80rem);
     margin: 0 auto;
 }
 
-.personality-quiz-page .home-nav {
+.personality-quiz-page .home-nav,
+.judgement-assess-page .home-nav,
+.opinion-changer-page .home-nav {
     position: relative;
     z-index: 2;
 }
 
-.personality-quiz-sun {
+.personality-quiz-sun,
+.judgement-assess-moon,
+.opinion-changer-sun {
     position: fixed;
     z-index: 0;
     top: 50%;
@@ -68,7 +74,9 @@
 }
 
 @media (min-width: 601px) {
-    .personality-quiz-sun {
+    .personality-quiz-sun,
+    .judgement-assess-moon,
+    .opinion-changer-sun {
         top: 57%;
         right: 4vw;
         left: auto;
@@ -77,7 +85,9 @@
     }
 }
 
-.personality-quiz-page main {
+.personality-quiz-page main,
+.judgement-assess-page main,
+.opinion-changer-page main {
     position: relative;
     z-index: 1;
     max-width: 72rem;
@@ -85,11 +95,15 @@
     padding: 1.5rem 1rem 4rem;
 }
 
-.personality-quiz-page main .quiz-title {
+.personality-quiz-page main .quiz-title,
+.judgement-assess-page main .quiz-title,
+.opinion-changer-page main .quiz-title {
     margin-bottom: 2rem;
 }
 
-.personality-quiz-page main .personality-quiz-intro {
+.personality-quiz-page main .personality-quiz-intro,
+.judgement-assess-page main .personality-quiz-intro,
+.opinion-changer-page main .personality-quiz-intro {
     max-width: 48rem;
     margin: -1rem 0 3rem;
 }
@@ -132,6 +146,10 @@
     font: inherit;
     font-size: clamp(1.15rem, 2.2vw, 1.5rem);
     cursor: pointer;
+}
+
+.personality-quiz-answer:only-child {
+    grid-column: 1 / -1;
 }
 
 .personality-quiz-answer:hover,
@@ -345,11 +363,15 @@
 }
 
 @media (max-width: 600px) {
-    .personality-quiz-page #wrapper {
+    .personality-quiz-page #wrapper,
+    .judgement-assess-page #wrapper,
+    .opinion-changer-page #wrapper {
         width: calc(100% - 2rem);
     }
 
-    .personality-quiz-page main {
+    .personality-quiz-page main,
+    .judgement-assess-page main,
+    .opinion-changer-page main {
         margin-top: 3rem;
     }
 
