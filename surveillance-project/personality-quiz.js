@@ -1,40 +1,44 @@
 const personalityQuestions = [
     {
-        q: "What is something you can't live without?",
-        a: ["Delicious food", "Fashion"]
+        q: "If you could describe your soul are you more..?",
+        a: ["Sweet", "Savoury"]
     },
     {
-        q: "QUESTION",
-        a: ["ANSWER", "ANSWER"]
+        q: "Which one are you?",
+        a: ["Introverted", "Not sure"]
     },
     {
-        q: "Q",
-        a: ["A", "A"]
+        q: "Do you have trouble sleeping?",
+        a: ["Often", "Not really"]
     },
     {
-        q: "Q",
-        a: ["A", "A"]
+        q: "What is your annual income, how many people live with you, what is you age and gender?<br> Just kidding, I already know! <br> Are you a cat or dog person?",
+        a: ["Cats", "You're funny"]
     },
     {
-        q: "Q",
-        a: ["A", "A"]
+        q: "How many hours do you spend on your phone daily?",
+        a: ["0-3", "4+"]
     }
 ];
 
 let questionHeading;
 let answersContainer;
+let quizContainer;
 let currentQuestion = 0;
 
 function setup() {
     noCanvas();
     questionHeading = select("#personality-question");
     answersContainer = select("#personality-answers");
+    quizContainer = select(".personality-quiz");
     showQuestion();
 }
 
 function showQuestion() {
     let question = personalityQuestions[currentQuestion];
 
+    quizContainer.removeClass("personality-quiz-complete");
+    answersContainer.removeClass("personality-quiz-result-content");
     questionHeading.html(question.q);
     questionHeading.removeClass("personality-quiz-result");
     answersContainer.html("");
@@ -63,18 +67,17 @@ function showNext() {
 }
 
 function showResult() {
-    questionHeading.html("Much to think about.");
+    questionHeading.html("Result");
     questionHeading.addClass("personality-quiz-result");
+    quizContainer.addClass("personality-quiz-complete");
+    answersContainer.addClass("personality-quiz-result-content");
     answersContainer.html("");
 
-    let restartButton = createButton("Start again");
-    restartButton.addClass("personality-quiz-restart");
-    restartButton.attribute("type", "button");
-    restartButton.parent(answersContainer);
-    restartButton.mousePressed(restartQuiz);
-}
+    let resultMessage = createP("You are a sensitive and artistic soul. Often misunderstood by others, you have a good heart, and are different, and more special than the average person. <br> You have an inherent quality, unique to you that might bring envy in other people. It's important that you cherish it, and keep developing your tastes and interests to blossom into an even better version of yourself.<br> Your lucky number is 99.  ");
+    resultMessage.addClass("personality-quiz-result-message");
+    resultMessage.parent(answersContainer);
 
-function restartQuiz() {
-    currentQuestion = 0;
-    showQuestion();
+    let continueLink = createA("selection_page.html", "Continue my unravelling");
+    continueLink.addClass("personality-quiz-continue");
+    continueLink.parent(answersContainer);
 }

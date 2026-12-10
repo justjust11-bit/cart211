@@ -1,7 +1,7 @@
 /* Shared background for the quiz destinations */
 .quiz-page {
     min-height: 100vh;
-    background: linear-gradient(to bottom right, #0d2340 0%, #7f5fd7 40%, #231f52 40%);
+    background: linear-gradient(to bottom right, #0d2340 0%, #6b5fd7 40%, #1c2750 40%);
 }
 
 .quiz-page main {
@@ -91,7 +91,7 @@
 
 .personality-quiz-page main .personality-quiz-intro {
     max-width: 48rem;
-    margin: -1rem 0 2rem;
+    margin: -1rem 0 3rem;
 }
 
 .personality-quiz {
@@ -104,10 +104,16 @@
     box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
 }
 
+.personality-quiz-complete {
+    display: flex;
+    min-height: 20rem;
+    flex-direction: column;
+}
+
 .personality-quiz h2 {
     margin: 0 0 1.75rem;
     color: #fff3f3;
-    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-size: clamp(1.125rem, 2.2vw, 1.4rem);
     line-height: 1.35;
 }
 
@@ -124,7 +130,7 @@
     background: #2f1e90;
     color: #fff3f3;
     font: inherit;
-    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-size: clamp(1.15rem, 2.2vw, 1.5rem);
     cursor: pointer;
 }
 
@@ -133,25 +139,45 @@
     background: #7379b4;
 }
 
-.personality-quiz-result {
-    margin: 0;
+.personality-quiz h2.personality-quiz-result {
+    margin: 0 0 1rem;
     color: #fff3f3;
-    font-size: clamp(1.75rem, 5vw, 3rem);
+    font-size: clamp(1.3rem, 2.8vw, 1.8rem);
     line-height: 1.2;
+    text-align: center;
 }
 
-.personality-quiz-restart {
-    margin-top: 1.5rem;
+.personality-quiz-result-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+}
+
+.personality-quiz-result-message {
+    width: 100%;
+    margin: 0;
+    font-size: clamp(1.125rem, 2.2vw, 1.4rem);
+    line-height: 1.5;
+    text-align: center;
+}
+
+.personality-quiz-continue {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
     padding: 0.75rem 1.25rem;
     border: 2px solid #afa4a4;
     background: #2f1e90;
     color: #fff3f3;
     font: inherit;
-    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
 }
 
-.personality-quiz-restart:hover,
-.personality-quiz-restart:focus-visible {
+.personality-quiz-continue:hover,
+.personality-quiz-continue:focus-visible {
     background: #7379b4;
 }
 

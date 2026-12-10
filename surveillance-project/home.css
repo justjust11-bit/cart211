@@ -90,7 +90,7 @@
     height: 100vh;
     height: 100svh;
     overflow: hidden;
-    background: linear-gradient(to bottom right, #0d2340 0%, #7f5fd7 40%, #231f52 40%);
+    background: linear-gradient(to bottom right, #0d2340 0%, #6b5fd7 40%, #1c2750 40%);
     background-size: 100% 100%;
     background-repeat: no-repeat;
 }
