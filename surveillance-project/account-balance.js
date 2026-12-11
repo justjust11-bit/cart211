@@ -4,7 +4,7 @@
 "use strict";
 
 let storageKey = "cart211-main-account-balance";
-const previousStartingBalance = 8122;
+const previousStartingBalances = [8122, 4583];
 let balanceDisplays = [];
 let negativeBalanceMessage;
 let buttonPressed = false;
@@ -32,7 +32,7 @@ function setup() {
     let startingBalance = Number(balanceDisplays[0].attribute("data-starting-balance"));
     let savedBalance = getItem(storageKey);
 
-    if (savedBalance === null || savedBalance === undefined || Number(savedBalance) === previousStartingBalance) {
+    if (savedBalance === null || savedBalance === undefined || previousStartingBalances.includes(Number(savedBalance))) {
         balance = Number(startingBalance);
         storeItem(storageKey, balance);
     }

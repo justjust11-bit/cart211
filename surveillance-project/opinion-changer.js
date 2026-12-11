@@ -17,7 +17,7 @@ const opinionQuestions = [
 
     },
     {
-        q: "Changing your style, such as decoration your home, trying on new accessories or even eating new food, adds excitement in your life that can rekindle your inner child.",
+        q: "Changing your style, such as decorating your home, trying on new accessories or even eating new food, adds excitement in your life that can rekindle your inner child.",
         a: ["Continue Enlightement"]
 
     }
