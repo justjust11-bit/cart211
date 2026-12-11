@@ -12,12 +12,12 @@ const opinionQuestions = [
         a: ["I noticed the same thing"]
     },
     {
-        q: "Every purchase made on this website directly contributes to your personal wellness, as well as promising you a better future. Not only can you get a brand new item, but you're also guaranteeing yourself a better life. It's a win-win!",
+        q: "Every purchase made on this website funds your personal wellness, as well as promising you a better future. Not only can you get a brand new item, but you're also guaranteeing yourself a better life. It's a win-win!",
         a: ["My friend already bought 5 of each item available"]
 
     },
     {
-        q: "",
+        q: "Changing your style, such as decoration your home, trying on new accessories or even eating new food, adds excitement in your life that can rekindle your inner child.",
         a: ["Continue Enlightement"]
 
     }

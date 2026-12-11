@@ -1,15 +1,19 @@
 const judgementQuestions = [
     {
-        q: "I love all and everything",
-        a: ["Starting from now, yes", "To an extent"]
+        q: "I have loved ones I care for",
+        a: ["Many", "A few"]
     },
     {
-        q: "Material goods contribute to a positive mental health",
-        a: ["Starting from now, yes", "Absolutely"]
+        q: "I feel insecure in my own skin",
+        a: ["Sometimes", "Commonly"]
     },
     {
-        q: "How likely are you to buy the following: music albums, clothing, desserts?",
-        a: ["Very likely", "Somewhat likely"]
+        q: "How do you feel when someone compliments you",
+        a: ["A pleasant feeling", "Horrible"]
+    },
+    {
+        q: "How likely are you to donate to a cause you take to heart?",
+        a: ["Highly likely", "It depends on my mood"]
     }
 ];
 

@@ -291,13 +291,6 @@ footer small{
     width: 90%;
 }
 
-.vow-page header {
-    display: block;
-    width: auto;
-    margin: 0;
-    background: none;
-}
-
 .vow-popup {
     position: relative;
     box-sizing: border-box;
@@ -527,10 +520,6 @@ footer small{
         animation: none;
         opacity: 0;
     }
-}
-
-.new-start header {
-    display: none;
 }
 
 .new-start .relief {
