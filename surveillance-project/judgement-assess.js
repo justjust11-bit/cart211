@@ -65,7 +65,7 @@ function showResult() {
     answersContainer.addClass("personality-quiz-result-content");
     answersContainer.html("");
 
-    let resultMessage = createP("Judgement result goes here.");
+    let resultMessage = createP("could be better");
     resultMessage.addClass("personality-quiz-result-message");
     resultMessage.parent(answersContainer);
 
